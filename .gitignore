@@ -1,0 +1,17 @@
+# Docker volumes
+mysql_data/
+grafana_data/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# IDE / Editor
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
